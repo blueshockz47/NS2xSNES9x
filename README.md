@@ -6,13 +6,11 @@
 
 A Super Nintendo emulator for Nintendo Switch 2, powered by Snes9x. Runs from hbmenu under kaiHEN.
 
-[**Download the current stable release**](https://github.com/blueshockz47/NS2xSNES9x/releases/latest) · [Install](#install) · [What's new in V1.2.0](#whats-new-in-v120) · [Report an issue](https://github.com/blueshockz47/NS2xSNES9x/issues)
-
-> **Current download: v1.0.0-Stable.** The V1.2.0-Stable build is prepared but not yet published. The new features below are not in the current download.
+[**Download V1.2.0-Stable (ZIP)**](https://github.com/blueshockz47/NS2xSNES9x/releases/download/v1.2.0/NS2xSNES9x-V1.2.0-Stable.zip) · [Release notes](https://github.com/blueshockz47/NS2xSNES9x/releases/tag/v1.2.0) · [Install](#install) · [What's new in V1.2.0](#whats-new-in-v120) · [Report an issue](https://github.com/blueshockz47/NS2xSNES9x/issues)
 
 ## Install
 
-1. Download the install ZIP from [Releases](https://github.com/blueshockz47/NS2xSNES9x/releases) and copy its `switch` folder to the SD card root. The app goes at `/switch/NS2xSNES9x/NS2xSNES9x.nro`.
+1. Download the install ZIP above and copy its `switch` folder to the SD card root. The app goes at `/switch/NS2xSNES9x/NS2xSNES9x.nro`.
 2. Put your own SNES games in `/roms/snes/` or add a custom folder in the app. Supported local formats: `.sfc`, `.smc`, `.fig`, `.swc` and compatible ZIP archives.
 3. Launch **NS2xSNES9x** from hbmenu. Press **A** to play, **Y** for Settings, and **ZL + ZR** in-game for the emulator menu on a full controller.
 
@@ -22,7 +20,7 @@ A Super Nintendo emulator for Nintendo Switch 2, powered by Snes9x. Runs from hb
 
 | Feature | How to use it |
 | --- | --- |
-| **Liquid Glass-inspired library** | Press **+** to switch between List and Grid. Tap the search bar for the native keyboard. In this build, other menus use the controller. |
+| **Liquid Glass-inspired library** | Press **+** to switch between List and Grid. Tap the search bar for the native keyboard. Other menus use the controller. |
 | **NAS library (SMB 2/3)** | Open **Settings → SMB**, enter your NAS IPv4 address, share and read-only account, then select **Save and connect**. **SD** and **SMB** badges identify the source. |
 | **Two players, two sideways Joy-Con** | Choose **Settings → Pair two Joy-Con** and press **SL + SR** on each separately, in player order. Then select a game's local two-player mode. If needed, pair through **HOME → Controllers → Change Grip/Order** instead. |
 | **Offline cheats and Game Genie** | Open **Cheats** in the in-game menu. Choose a built-in cheat matched to your ROM or enter a Game Genie code manually. Cheats start off. |

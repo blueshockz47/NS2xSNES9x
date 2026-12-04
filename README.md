@@ -1,6 +1,8 @@
 # NS2xSNES9x
 
-![NS2xSNES9x release banner](banner.png)
+<p align="center">
+  <img src="icon.jpg" alt="NS2xSNES9x kaiHEN logo" width="256" />
+</p>
 
 **A modern SNES emulator for Nintendo Switch 2.**
 

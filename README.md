@@ -1,100 +1,48 @@
 # NS2xSNES9x
 
 <p align="center">
-  <img src="icon.jpg" alt="NS2xSNES9x kaiHEN logo" width="256" />
+  <img src="icon.jpg" alt="NS2xSNES9x app icon" width="192" />
 </p>
 
-**A modern SNES emulator for Nintendo Switch 2.**
+A Super Nintendo emulator for Nintendo Switch 2, powered by Snes9x. Runs from hbmenu under kaiHEN.
 
-Powered by Snes9x and designed for kaiHEN homebrew. Based on [SW2SNES by Rodpad](https://github.com/Rodpad/SW2SNES).
+[**Download the current stable release**](https://github.com/blueshockz47/NS2xSNES9x/releases/latest) · [Install](#install) · [What's new in V1.2.0](#whats-new-in-v120) · [Report an issue](https://github.com/blueshockz47/NS2xSNES9x/issues)
 
-![Version](https://img.shields.io/badge/version-1.0.0--Stable-brightgreen) ![Platform](https://img.shields.io/badge/platform-Switch%202-lightgrey)
+> **Current download: v1.0.0-Stable.** The V1.2.0-Stable build is prepared but not yet published. The new features below are not in the current download.
 
-[**Download v1.0.0-Stable**](https://github.com/blueshockz47/NS2SNES-9X/releases/download/v1.0.0-Stable/NS2xSNES9x-v1.0.0-Stable.zip) · [Installation](#installation) · [Controls](#controls) · [Cover art](#cover-art) · [Report an issue](https://github.com/blueshockz47/NS2SNES-9X/issues)
+## Install
 
-## Features
+1. Download the install ZIP from [Releases](https://github.com/blueshockz47/NS2xSNES9x/releases) and copy its `switch` folder to the SD card root. The app goes at `/switch/NS2xSNES9x/NS2xSNES9x.nro`.
+2. Put your own SNES games in `/roms/snes/` or add a custom folder in the app. Supported local formats: `.sfc`, `.smc`, `.fig`, `.swc` and compatible ZIP archives.
+3. Launch **NS2xSNES9x** from hbmenu. Press **A** to play, **Y** for Settings, and **ZL + ZR** in-game for the emulator menu on a full controller.
 
-- **Modern library:** fullscreen List and Grid views, search, favourites, recent games, playtime and multiple ROM folders.
-- **Touch navigation:** native search keyboard, library gestures, Settings scrolling, folder selection and navigation buttons.
-- **Smart Cover Matching:** PNG, JPG and JPEG support, automatic filename matching, custom folders, recursive scanning and unmatched artwork diagnostics.
-- **Eight themes:** Dark, OLED Black, Light, Classic Violet, Retro Ivory, Neon Cyber, Retro CRT and Midnight Ocean.
-- **Flexible emulation:** Snes9x core, enhancement chips, rewind, fast-forward, run-ahead, display filters and adjustable performance settings.
-- **Save management:** ten save-state slots, SRAM backups, resume and per-game settings.
-- **Offline operation:** no required internet connection.
+**Updating?** Back up the app folder and replace only the NRO. Keep your saves, settings and cover art.
 
-## Installation
+## What's new in V1.2.0
 
-1. Download the latest release from [Releases](https://github.com/blueshockz47/NS2SNES-9X/releases).
-2. Extract and copy the NRO to your SD card using either location below.
-3. Add your own SNES games to the ROM folder.
-4. Launch NS2xSNES9x through hbmenu under kaiHEN.
-
-```text
-SD card/
-├── switch/NS2xSNES9x/
-│   ├── NS2xSNES9x.nro
-│   └── covers/
-└── roms/snes/
-```
-
-**Alternative installation:** place `NS2xSNES9x.nro` directly in the SD card root (`/NS2xSNES9x.nro`) and launch it using a compatible homebrew launcher. The emulator still stores its data and cover art in `/switch/NS2xSNES9x/`.
-
-Supported games: `.sfc`, `.smc`, `.fig`, `.swc` and compatible `.zip` archives.
-
-**Updating:** close the emulator, back up its data folder and replace only the NRO. Keep your saves and settings. Older fork data may be imported automatically without overwriting existing files.
-
-## Controls
-
-| Button | Action |
+| Feature | How to use it |
 | --- | --- |
-| D-pad / left stick | Navigate |
-| A | Play |
-| L / R | Change page |
-| ZL / ZR | Change library category |
-| + | List / Grid |
-| − | Search |
-| X | Refresh |
-| Y | Settings |
-| B | Back / Exit |
-| ZL + ZR (in-game) | Emulator menu |
+| **Liquid Glass-inspired library** | Press **+** to switch between List and Grid. Tap the search bar for the native keyboard. In this build, other menus use the controller. |
+| **NAS library (SMB 2/3)** | Open **Settings → SMB**, enter your NAS IPv4 address, share and read-only account, then select **Save and connect**. **SD** and **SMB** badges identify the source. |
+| **Two players, two sideways Joy-Con** | Choose **Settings → Pair two Joy-Con** and press **SL + SR** on each separately, in player order. Then select a game's local two-player mode. If needed, pair through **HOME → Controllers → Change Grip/Order** instead. |
+| **Offline cheats and Game Genie** | Open **Cheats** in the in-game menu. Choose a built-in cheat matched to your ROM or enter a Game Genie code manually. Cheats start off. |
+| **Steadier playback defaults** | Native game timing, 48 kHz stereo output and a larger audio buffer. Demanding optional settings are off by default. |
+| **Cleaner header** | The version is shown in **Settings → Credits**, not at the top of the library. |
 
-In handheld mode, tap to select, double-tap a game to launch, or swipe to browse. Settings and library navigation also support touch. In-game menus remain controller-operated.
+For a quick two-player check, try **Super Mario Kart → 2 Player Game → Battle Mode**. On a single sideways Joy-Con, **SL + SR + stick click** opens the in-game menu.
 
-## Cover art
+SMB is optional and read-only. It browses standalone games in one folder; remote ZIPs are not supported. Use a dedicated account on a trusted LAN. Its password is stored in `smb.conf` on your SD card, so keep that file private.
 
-Copy PNG, JPG or JPEG images (up to 1024 × 1024) into `/switch/NS2xSNES9x/covers/`, then open **Settings → Cover Art → Scan Cover Art**.
+## Cover art and saves
 
-Smart matching recognizes common naming conventions, for example:
+Put PNG or JPEG covers (up to 1024 × 1024) in `/switch/NS2xSNES9x/covers/`, then use **Settings → Cover Art → Scan Cover Art**. Match the filename to the game if automatic matching misses it.
 
-| ROM | Cover |
-| --- | --- |
-| ActRaiser 2 (U).sfc | actraiser_2_usa.jpg |
-| Aladdin (U) [!].sfc | Aladdin.jpg |
+The emulator includes save states, SRAM backups, favourites, recent games and per-game settings. No games or commercial artwork are bundled.
 
-Custom folders and subfolders are supported. Original files are never renamed. Artwork retains its aspect ratio in both library views. Some titles may require exact filenames; online artwork downloads are not included.
+## Feedback and credits
 
-## Help & feedback
+For a bug report, include the app version, game, settings and steps to reproduce it in a [GitHub issue](https://github.com/blueshockz47/NS2xSNES9x/issues).
 
-If games or artwork are missing, check your folder settings and refresh or rescan. For crashes or compatibility issues, include your emulator version, game, settings and reproduction steps in a [GitHub issue](https://github.com/blueshockz47/NS2SNES-9X/issues).
+Developed by **blueshockz47**, based on [Rodpad's SW2SNES](https://github.com/Rodpad/SW2SNES). Thanks to the Snes9x, devkitPro, ouncebrew and kaiHEN contributors.
 
-## Credits
-
-Developed by **blueshockz47**. Based on [Rodpad's SW2SNES](https://github.com/Rodpad/SW2SNES), with thanks to Snes9x contributors, devkitPro, ouncebrew, libounce and the kaiHEN community.
-
-No ROMs or commercial artwork are included.
-
-## Licence
-
-The original SW2SNES code and NS2xSNES9x modifications (everything outside `third_party/`) is under the MIT licence
-(see `LICENSE`). **Snes9x is not free software for commercial use**: its licence
-allows free non-commercial use and distribution only, so NS2xSNES9x as a whole may
-only be used and distributed non-commercially. See `licenses/snes9x-LICENSE.txt`.
-
-It also includes:
-
-- libretro-common (MIT)
-- Roboto (Apache 2.0) and Source Code Pro (SIL OFL 1.1) fonts
-- libounce and libnx (ISC), libkaihen (ISC), OunceVK / Mesa (MIT), mimalloc (MIT),
-  FreeType (FTL), HarfBuzz (MIT), libpng, libjpeg-turbo, zlib, minizip (zlib licence) and bzip2
-
-Their licence texts are in `licenses/`.
+The frontend is [MIT-licensed](LICENSE). The [Snes9x core license](licenses/snes9x-LICENSE.txt) restricts use and distribution to non-commercial purposes. See [licenses/](licenses/) for third-party notices.

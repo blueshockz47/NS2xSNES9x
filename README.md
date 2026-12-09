@@ -6,7 +6,16 @@
 
 A Super Nintendo emulator for Nintendo Switch 2, powered by Snes9x. Runs from hbmenu under kaiHEN.
 
-[**Download V1.2.0-Stable (ZIP)**](https://github.com/blueshockz47/NS2xSNES9x/releases/download/v1.2.0/NS2xSNES9x-V1.2.0-Stable.zip) · [Release notes](https://github.com/blueshockz47/NS2xSNES9x/releases/tag/v1.2.0) · [Install](#install) · [What's new in V1.2.0](#whats-new-in-v120) · [Report an issue](https://github.com/blueshockz47/NS2xSNES9x/issues)
+[**Download v1.3.0 (ZIP)**](https://github.com/blueshockz47/NS2xSNES9x/releases/download/v1.3.0/NS2xSNES9x-v1.3.0.zip) · [Source ZIP](https://github.com/blueshockz47/NS2xSNES9x/releases/download/v1.3.0/NS2xSNES9x-v1.3.0-SOURCE.zip) · [Release notes](https://github.com/blueshockz47/NS2xSNES9x/releases/tag/v1.3.0) · [Install](#install) · [Report an issue](https://github.com/blueshockz47/NS2xSNES9x/issues)
+
+## What's new in v1.3.0
+
+- Faster library navigation and persistent selection.
+- Asynchronous cover loading and more responsive NAS browsing.
+- Liquid Glass interface, offline cheats and existing save support retained.
+- Version synchronized in Credits, launcher metadata and release source.
+
+Native compilation and host checks passed according to the release notes. Hardware validation of the rebuilt app is still pending.
 
 ## Install
 
@@ -16,7 +25,7 @@ A Super Nintendo emulator for Nintendo Switch 2, powered by Snes9x. Runs from hb
 
 **Updating?** Back up the app folder and replace only the NRO. Keep your saves, settings and cover art.
 
-## What's new in V1.2.0
+## Features and controls
 
 | Feature | How to use it |
 | --- | --- |
@@ -44,3 +53,11 @@ For a bug report, include the app version, game, settings and steps to reproduce
 Developed by **blueshockz47**, based on [Rodpad's SW2SNES](https://github.com/Rodpad/SW2SNES). Thanks to the Snes9x, devkitPro, ouncebrew and kaiHEN contributors.
 
 The frontend is [MIT-licensed](LICENSE). The [Snes9x core license](licenses/snes9x-LICENSE.txt) restricts use and distribution to non-commercial purposes. See [licenses/](licenses/) for third-party notices.
+
+## Support and other projects
+
+Check out [NS2xPCSX](https://github.com/blueshockz47/NS2xPCSX-Enhanced) for PlayStation games on Switch 2.
+
+[Ko-fi — blueshockz47](https://ko-fi.com/blueshockz47)
+
+NS2xSNES9x is distributed for non-commercial use under the applicable core license.

@@ -58,6 +58,8 @@ The frontend is [MIT-licensed](LICENSE). The [Snes9x core license](licenses/snes
 
 Check out [NS2xPCSX](https://github.com/blueshockz47/NS2xPCSX-Enhanced) for PlayStation games on Switch 2.
 
-[Ko-fi — blueshockz47](https://ko-fi.com/blueshockz47)
-
 NS2xSNES9x is distributed for non-commercial use under the applicable core license.
+
+If you’d like to support future development and Switch 2 hardware testing, you can buy me a coffee.
+
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/blueshockz47)
